@@ -6,3 +6,5 @@ Green
 green
 Blue
 Blue
+Indigo
+Violet
